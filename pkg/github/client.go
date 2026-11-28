@@ -12,7 +12,7 @@ import (
 	"time"
 
 	"github.com/gofri/go-github-ratelimit/github_ratelimit"
-	"github.com/google/go-github/v92/github"
+	"github.com/google/go-github/v93/github"
 	"github.com/rs/zerolog/log"
 
 	"golang.org/x/oauth2"
@@ -263,7 +263,7 @@ func IsAcceptedError(target error) bool {
 }
 
 func (cli GithubClient) AddRebaseComment(pr *github.PullRequest) TemplatedError {
-	update, _, err := cli.Client.PullRequests.UpdateBranch(cli.ctx, cli.cfg.GitHubOwner, cli.cfg.GitHubRepository, pr.GetNumber(), nil)
+	update, _, err := cli.Client.PullRequests.UpdateBranch(cli.ctx, cli.cfg.GitHubOwner, cli.cfg.GitHubRepository, pr.GetNumber(), github.UpdatePullRequestBranchRequest{})
 	if err != nil && !IsAcceptedError(err) {
 		cli.logger.Error("Error updating branch", "error", err)
 		return NewAPIError(cli.ctx, err)
