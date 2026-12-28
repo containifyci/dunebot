@@ -3,7 +3,7 @@ module .containifyci
 go 1.27.4
 
 require (
-	github.com/containifyci/engine-ci/client v0.31.13
+	github.com/containifyci/engine-ci/client v0.31.14
 	github.com/containifyci/engine-ci/protos2 v0.27.8
 )
 

@@ -1,7 +1,7 @@
 github.com/bufbuild/protocompile v0.14.1 h1:iA73zAf/fyljNjQKwYzUHD6AD4R8KMasmwa/FBatYVw=
 github.com/bufbuild/protocompile v0.14.1/go.mod h1:ppVdAIhbr2H8asPk6k4pY7t9zB1OU5DoEw9xY/FUi1c=
-github.com/containifyci/engine-ci/client v0.31.13 h1:YP0fbeWjlC0UPdeo8ukwgZFFNwgiGraKX0FDfnqPYGo=
-github.com/containifyci/engine-ci/client v0.31.13/go.mod h1:gK7lA7STH2CnV5x6gCevX3/UVb0wAsN7j8YTrt0dwO0=
+github.com/containifyci/engine-ci/client v0.31.14 h1:xN4U5+Z/vv1PcOMR1sCGYJ86mHPgwK6x9HVbDkPuTqw=
+github.com/containifyci/engine-ci/client v0.31.14/go.mod h1:/3E4akOAS6+GHXi/DF8NFcs6zl8Ti6QGAuQpYd7CePE=
 github.com/containifyci/engine-ci/protos2 v0.27.8 h1:v8OjsHJ80B4kdZ5BnAtoxqMvGPtKnYUmT2oKdHqJcVs=
 github.com/containifyci/engine-ci/protos2 v0.27.8/go.mod h1:fmv2EfznAX2QyYZ7rWilVDB/IHJII3XaSLIBydON2t4=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
